@@ -1,1 +1,22 @@
 # Docker
+
+```mermaid
+graph TD
+    s["/"]
+    s-->bin
+    s-->dev
+    s-->etc
+    s-->home
+    s-->lib
+    s-->media
+    s-->mnt
+    s-->opt
+    s-->proc
+    s-->run
+    s-->sbin
+    s-->srv
+    s-->sys
+    s-->tmp
+    s-->usr
+    s-->var
+```
