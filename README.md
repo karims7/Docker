@@ -5,9 +5,7 @@ environment using Linux namespaces (user, UTS, PID, mount, cgroup), an
 overlayfs root built from an Alpine rootfs, and cgroups v2 for CPU and
 memory limits.
 
-> ⚠️ **This is a learning project and has vulnerabilities.** It is not
-> hardened and is not safe to run untrusted workloads. Do not use it in
-> production or anywhere security matters.
+> ⚠️ **This is a learning project and has vulnerabilities.** 
 
 ## Requirements
 
